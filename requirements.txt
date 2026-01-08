@@ -1,0 +1,9 @@
+# Investment & Trading Profit Tracker
+# Python 3.8+ required
+
+# Tkinter is included in the Python standard library
+# No additional packages required for basic functionality
+
+# Optional: For enhanced functionality
+# pillow>=10.0.0  # For image support
+# matplotlib>=3.7.0  # For charts and graphs
