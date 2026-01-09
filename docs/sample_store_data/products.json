@@ -1,0 +1,65 @@
+[
+  {
+    "id": "prod_001",
+    "title": "Classic Cotton T-Shirt",
+    "description": "A comfortable everyday t-shirt made from 100% organic cotton. Soft, breathable, and perfect for any casual occasion.",
+    "price": "29.99",
+    "variants": [
+      {"title": "Small / White", "price": "29.99", "inventory": 50},
+      {"title": "Medium / White", "price": "29.99", "inventory": 75},
+      {"title": "Large / White", "price": "29.99", "inventory": 60},
+      {"title": "Small / Black", "price": "29.99", "inventory": 45},
+      {"title": "Medium / Black", "price": "29.99", "inventory": 80},
+      {"title": "Large / Black", "price": "29.99", "inventory": 55}
+    ],
+    "tags": ["basics", "cotton", "casual", "t-shirt"],
+    "product_type": "Tops"
+  },
+  {
+    "id": "prod_002",
+    "title": "Summer Floral Dress",
+    "description": "A beautiful lightweight dress perfect for summer days. Features a flattering A-line silhouette with adjustable spaghetti straps.",
+    "price": "89.99",
+    "variants": [
+      {"title": "XS", "price": "89.99", "inventory": 20},
+      {"title": "S", "price": "89.99", "inventory": 35},
+      {"title": "M", "price": "89.99", "inventory": 40},
+      {"title": "L", "price": "89.99", "inventory": 30},
+      {"title": "XL", "price": "89.99", "inventory": 25}
+    ],
+    "tags": ["summer", "dress", "floral", "casual"],
+    "product_type": "Dresses"
+  },
+  {
+    "id": "prod_003",
+    "title": "Cozy Knit Sweater",
+    "description": "Stay warm and stylish with our premium knit sweater. Made from a soft wool blend, perfect for layering.",
+    "price": "79.99",
+    "variants": [
+      {"title": "S / Navy", "price": "79.99", "inventory": 25},
+      {"title": "M / Navy", "price": "79.99", "inventory": 30},
+      {"title": "L / Navy", "price": "79.99", "inventory": 20},
+      {"title": "S / Cream", "price": "79.99", "inventory": 28},
+      {"title": "M / Cream", "price": "79.99", "inventory": 35},
+      {"title": "L / Cream", "price": "79.99", "inventory": 22}
+    ],
+    "tags": ["sweater", "winter", "knit", "warm"],
+    "product_type": "Tops"
+  },
+  {
+    "id": "prod_004",
+    "title": "High-Rise Skinny Jeans",
+    "description": "Our best-selling jeans with the perfect stretch. High-rise fit that flatters every body type.",
+    "price": "69.99",
+    "variants": [
+      {"title": "25", "price": "69.99", "inventory": 40},
+      {"title": "26", "price": "69.99", "inventory": 55},
+      {"title": "27", "price": "69.99", "inventory": 60},
+      {"title": "28", "price": "69.99", "inventory": 50},
+      {"title": "29", "price": "69.99", "inventory": 45},
+      {"title": "30", "price": "69.99", "inventory": 35}
+    ],
+    "tags": ["jeans", "denim", "skinny", "high-rise"],
+    "product_type": "Bottoms"
+  }
+]
