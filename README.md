@@ -1,33 +1,33 @@
-# addmefast
+# ShopAssist Autopilot (Idea #5) — Monorepo
 
-0.0.7
-- added soundcloud support ( follow & like )
-- added youtube support ( subscribe & like )
-- fix tiktok like
+ShopAssist Autopilot is an end-to-end SaaS MVP that provides:
+- **Admin portal** (Next.js): stores, tickets inbox, knowledge manager, settings, analytics
+- **Backend API** (FastAPI): multi-tenant store management, ticketing, knowledge + RAG, Shopify + email pipelines
+- **Widget** (vanilla TS): embeddable chat widget via a single script tag
+- **Worker** (Celery + Redis): Shopify sync, knowledge indexing, IMAP polling, retention cleanup
+- **Postgres + pgvector**: hybrid retrieval (full-text + vector)
 
-0.0.6
-- fix tiktok like
+## Repo layout
+```
+/backend   FastAPI API + Celery worker
+/frontend  Next.js admin portal
+/widget    embeddable widget build (widget.js)
+/shared    prompts + shared types/openapi
+/docs      product spec + architecture + deployment docs
+/scripts   dev scripts + seed/demo tooling
+```
 
-0.0.5
-- added twitter support ( follow & like )
+## Local dev (high level)
+- Start infra: `docker compose up -d`
+- Backend: install deps + run migrations + start API
+- Frontend: `npm install && npm run dev`
+- Widget: `npm install && npm run build` (served via CDN in prod; via local file in dev)
 
-AddMeFast is a network that will help you grow your social presence, allow you to look and choose who you want to like/subscribe/follow/view and skip those who you are not interested in. 
-you can get free points by liking/following/viewing/subscribing/listening the others pages/accounts/videos/profiles/music. 
-The points you get will be used to increase likes/views/shares and others on your social media accounts such as Facebook, Twitter, Instagram, TikTok, YouTube and many more.
+See:
+- `docs/product_spec.md`
+- `docs/architecture.md`
+- `scripts/dev.sh` (macOS/Linux) or `scripts/dev.bat` (Windows)
 
-*** YOU MUST USE ENGLISH LAYOUT FOR YOUR DUMMY SOCIAL MEDIA ACCOUNT ***
-
-*** YOU HAVE TO ALLOW POPUP FOR ADDMEFAST SITE IN CHROME/EDGE/OPERA SETTINGS !!! ***
-
-
-use dummy account instead of main account to get points
-- if you use instagram account to gain points, YOU HAVE TO LOGOUT AND LOGIN AGAIN (INSTAGRAM ACCOUNT RELOGIN)
-
-How to use and Demo : https://www.youtube.com/watch?v=_DTZEEoTzZk
-
-if you have any questions please leave a comment on youtube :)
-
-I really hope for your support by subscribing to my youtube channel :
-https://www.youtube.com/channel/UCqRqvw9n7Lrh79x3dRDOkDg
-
-note: The extension may not work in the future if tiktok/instagram/facebook/twitter/soundcloud/youtube/addmefast change their layout, in this case, you should subscribe my channel to get an update for the new script.
+## Note about legacy files
+This repository originally contained unrelated legacy browser-extension files at the repo root.
+They are not used by ShopAssist Autopilot; the SaaS code lives under the monorepo folders above.
